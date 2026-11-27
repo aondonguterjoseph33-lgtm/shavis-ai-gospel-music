@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071a3d">
+<meta name="description" content="SHAVIS AI GOSPEL MUSIC — Songs That Touch Hearts, Music That Draws Souls to God.">
+<title>SHAVIS AI GOSPEL MUSIC</title>
+<style>
+:root{--navy:#071a3d;--navy2:#102952;--gold:#e6bd68;--white:#fff;--muted:#c4cfdf;--purple:#7760c9;--panel:#10264a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#06142d;color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(5,18,42,.96);backdrop-filter:blur(12px);border-bottom:1px solid #263957}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:1px;font-size:15px}.brand span{color:var(--gold)}
+nav{display:flex;gap:20px;font-size:13px;color:#e0e6f0}nav a:hover{color:var(--gold)}.menu{display:none;background:transparent;color:white;border:1px solid #62708a;border-radius:8px;padding:7px 10px}
+.hero{background:radial-gradient(ellipse at 75% 30%,#44346d66,transparent 40%),linear-gradient(120deg,#071a3d,#0b2148 65%,#171c43);padding:68px 0 78px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:bold}
+h1{font-size:clamp(39px,6vw,70px);line-height:1.04;letter-spacing:-2px;margin:15px 0 20px}h1 span,.gold{color:var(--gold)}
+.hero p{font-size:17px;color:#d3dbea;max-width:650px}.portrait-frame{justify-self:center;width:min(340px,85%);aspect-ratio:4/5;border:3px solid var(--gold);padding:8px;border-radius:180px 180px 24px 24px;background:#ffffff10;box-shadow:0 25px 70px #0008}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center 28%;border-radius:170px 170px 17px 17px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn{display:inline-block;border:1px solid var(--gold);border-radius:30px;padding:12px 20px;font-weight:bold;font-size:13px;cursor:pointer}.btn.primary{background:var(--gold);color:#18213a}.btn:hover{filter:brightness(1.1);transform:translateY(-1px)}
+section{padding:70px 0}.dark{background:#091b39}.head{text-align:center;max-width:700px;margin:0 auto 34px}.head h2{font-size:clamp(28px,4vw,40px);margin:8px 0}.head p,.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,#132e57,#0b1d3b);border:1px solid #e6bd682b;border-radius:17px;overflow:hidden}
+.cover{height:155px;display:grid;place-items:center;background:radial-gradient(circle,#e6bd6833,transparent 50%),linear-gradient(135deg,#1a3561,#29204f);color:var(--gold);font-size:42px}
+.cardbody{padding:18px}.card h3{margin:0 0 4px}.card p{color:var(--muted);font-size:13px;margin:0 0 14px}.row{display:flex;gap:8px;flex-wrap:wrap}
+.small{font-size:12px;padding:8px 12px;border-radius:20px;border:1px solid #b9934d;background:transparent;color:var(--gold);cursor:pointer}
+.player{margin-top:26px;background:#10264a;border:1px solid #e6bd6833;border-radius:16px;padding:18px}.player-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.player audio{width:100%;margin-top:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.quote{font-size:clamp(25px,4vw,38px);font-weight:bold;line-height:1.3}
+.box{background:linear-gradient(145deg,#142e56,#101b3b);border:1px solid #e6bd6833;border-radius:18px;padding:25px}.box h3{color:var(--gold);margin-top:0}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.value{background:#10264a;padding:22px;border-radius:14px;border:1px solid #ffffff12}.value b{color:var(--gold);font-size:24px}
+form{display:grid;gap:12px}input,textarea{width:100%;padding:12px;border-radius:9px;border:1px solid #425575;background:#081a37;color:white}textarea{min-height:110px;resize:vertical}label{font-size:13px;color:#d7deeb}
+.song-tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}.song-tools input{max-width:320px}.hidden{display:none!important}
+footer{padding:28px 0;border-top:1px solid #263957;color:#aebbd0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.modal{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;padding:18px;z-index:30}.modal.show{display:flex}.modalbox{background:#10264a;border:1px solid #e6bd68;border-radius:16px;max-width:650px;width:100%;max-height:85vh;overflow:auto;padding:24px}.modalbox button{float:right}
+.notice{font-size:12px;color:#aebbd0;margin-top:18px}
+
+.composer-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.composer-form{display:grid;gap:13px}.composer-form label{display:grid;gap:6px;color:#d7deeb;font-size:13px}
+.composer-form select{width:100%;padding:12px;border-radius:9px;border:1px solid #425575;background:#081a37;color:white}
+.output{min-height:300px;white-space:pre-wrap;background:#081a37;border:1px solid #425575;border-radius:12px;padding:16px;color:#e8edf5;font-size:13px;overflow-wrap:anywhere}
+\n@media(max-width:780px){.hero-grid,.two,.composer-grid{grid-template-columns:1fr}.portrait-frame{width:230px;grid-row:1}.hero-grid>div:first-child{grid-row:2}.cards,.values{grid-template-columns:1fr}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#071a3d;padding:18px 4%;flex-direction:column}nav.open{display:flex}.menu{display:block}.hero{padding:45px 0 60px}.player-top{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">SHAVIS <span>AI</span> GOSPEL MUSIC</a><button class="menu" id="menuBtn">MENU ☰</button>
+<nav id="nav"><a href="#home">Home</a><a href="#music">Music</a><a href="#composer">AI Composer</a><a href="#message">Song Messages</a><a href="#about">About</a><a href="#community">Community</a><a href="#manage">Manage Songs</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">Faith • Hope • Worship</div>
+<h1>Songs That Touch Hearts.<br><span>Music That Draws Souls to God.</span></h1>
+<p>Welcome to SHAVIS AI GOSPEL MUSIC — a home for inspirational gospel songs created to encourage faith, awaken hearts and remind every listener of God's love.</p>
+<div class="actions"><a class="btn primary" href="#music">EXPLORE THE MUSIC</a><a class="btn" href="#about">OUR MISSION</a></div></div>
+<div class="portrait-frame"><img src="assets/shavis-founder.jpg" alt="Founder of Shavis AI Gospel Music"></div></div></section>
+
+<section id="music"><div class="wrap"><div class="head"><div class="eyebrow">The sound of faith</div><h2>Our Music Library</h2><p>Listen to songs of prayer, hope, surrender and spiritual reflection.</p></div>
+<div class="song-tools"><input id="searchSongs" placeholder="Search songs..." aria-label="Search songs"><span class="muted" id="songCount"></span></div>
+<div class="cards" id="songList"></div>
+<div class="player"><div class="player-top"><div><small class="gold">NOW PLAYING</small><div id="nowTitle">Choose a song to begin</div></div><span class="muted" id="nowArtist">SHAVIS AI GOSPEL MUSIC</span></div><audio id="audioPlayer" controls preload="metadata"></audio></div>
+<p class="notice">New songs can be added in Manage Songs. Audio files added here are saved in this browser on this device. For a public website where all visitors can access uploaded music, connect cloud storage and a database before launch.</p>
+</div></section>
+
+
+<section id="composer">
+<div class="wrap">
+<div class="head"><div class="eyebrow">Create with purpose</div><h2>SHAVIS AI Song Composer</h2>
+<p>Shape your song idea into a structured gospel songwriting brief, ready to use with an AI music tool such as Suno.</p></div>
+<div class="composer-grid">
+<div class="box">
+<form class="composer-form" id="composerForm">
+<label>What is your song about?<textarea id="songTheme" required placeholder="Example: A young believer asking God for strength to remain pure in a world full of temptation."></textarea></label>
+<label>Song language<select id="songLanguage"><option>English</option><option>English with Nigerian expressions</option><option>Pidgin English</option></select></label>
+<label>Gospel style<select id="songStyle"><option>Contemporary Nigerian Christian Gospel Worship</option><option>Afro-Gospel</option><option>Deep Gospel Worship</option><option>Inspirational Gospel Ballad</option><option>Traditional Gospel</option><option>Acoustic Gospel</option></select></label>
+<label>Vocal arrangement<select id="songVoice"><option>Emotional male lead with gospel choir</option><option>Emotional female lead with gospel choir</option><option>Male and female duet</option><option>Gospel choir lead</option><option>Solo vocal</option></select></label>
+<label>Mood<select id="songMood"><option>Deeply spiritual, emotional, reflective and hopeful</option><option>Joyful, uplifting and victorious</option><option>Prayerful, sorrowful and intimate</option><option>Powerful, passionate and awakening</option></select></label>
+<label>Tempo<select id="songTempo"><option>76 BPM — slow and heartfelt</option><option>68 BPM — very slow and prayerful</option><option>84 BPM — gentle mid-tempo</option><option>96 BPM — uplifting gospel groove</option><option>110 BPM — energetic Afro-gospel</option></select></label>
+<label>Scripture inspiration (optional)<input id="songVerse" placeholder="Example: Psalm 51:10"></label>
+<button class="btn primary" type="submit">BUILD MY SONG BRIEF</button>
+</form></div>
+<div class="box"><h3>Your Suno-ready music description</h3>
+<div class="output" id="composerOutput">Your song brief will appear here. Enter your theme and choices, then tap “Build My Song Brief”.</div>
+<div class="actions"><button class="btn" type="button" id="copyBrief">COPY DESCRIPTION</button><button class="btn" type="button" id="copyFullPrompt">COPY FULL SONG PROMPT</button></div>
+<hr style="border-color:#344767;margin:22px 0">
+<h3>AI Studio access</h3><p class="muted" style="font-size:13px">Enter the private studio code configured by the site owner on Vercel. Do not share it with visitors.</p>
+<input id="studioCode" type="password" autocomplete="off" placeholder="Private studio access code">
+<div class="actions"><button class="btn primary" type="button" id="generateLyrics">GENERATE FULL LYRICS</button><button class="btn" type="button" id="generateAudio">GENERATE MUSIC AUDIO</button></div>
+<div id="aiStatus" class="notice" aria-live="polite"></div>
+<h3 style="margin-top:22px">Generated lyrics</h3><textarea id="generatedLyrics" style="min-height:260px" placeholder="AI-generated lyrics will appear here."></textarea>
+<div class="actions"><button class="btn" type="button" id="copyLyrics">COPY LYRICS</button></div>
+<h3 style="margin-top:22px">Generated audio</h3><audio id="generatedAudio" controls style="width:100%"></audio>
+<div class="actions"><a class="btn" id="downloadGeneratedAudio" hidden download="shavis-ai-gospel-song.mp3">DOWNLOAD GENERATED MP3</a></div>
+<p class="notice">Live generation works only after the Vercel server functions and provider keys are configured. Music generation uses a paid ElevenLabs Music API plan. Keep all API keys on the server, never in this page.</p>
+</div>
+</div></div></section>
+
+<section class="dark" id="message"><div class="wrap two"><div><div class="eyebrow">Beyond the melody</div><h2 class="quote">Every song carries a message. <span class="gold">Every message can touch a life.</span></h2><p class="muted">Discover the meaning behind each song, its biblical inspiration and the reflection it offers to listeners.</p></div>
+<div class="box"><h3>The Message Behind the Song</h3><p><b>Hold Us by Your Hand</b></p><p class="muted">Even when life is confusing and temptation feels strong, we can ask God for direction, mercy and strength. We are not meant to walk through life's struggles alone.</p><p><i>“Hold thou me up, and I shall be safe.” — Psalm 119:117 (KJV)</i></p></div></div></section>
+
+<section id="about"><div class="wrap"><div class="head"><div class="eyebrow">Who we are</div><h2>Our Mission</h2><p>Using AI-assisted music creation as a creative tool to share messages rooted in Christian faith.</p></div>
+<div class="values"><div class="value"><b>01</b><h3>Inspire</h3><p class="muted">Encourage people through songs filled with faith, hope and truth.</p></div><div class="value"><b>02</b><h3>Awaken</h3><p class="muted">Invite listeners to reflect on their choices, purpose and relationship with God.</p></div><div class="value"><b>03</b><h3>Draw Closer</h3><p class="muted">Point hearts towards God's love, grace, forgiveness and salvation.</p></div></div></div></section>
+
+<section class="dark" id="manage"><div class="wrap"><div class="head"><div class="eyebrow">Your music workspace</div><h2>Manage Songs</h2><p>Add a song, audio file, lyrics and message to this browser's local music library.</p></div>
+<div class="box"><form id="songForm"><label>Song title<input id="title" required placeholder="e.g. Hold Us by Your Hand"></label><label>Short description<input id="description" placeholder="What is the song about?"></label><label>Biblical inspiration<input id="bible" placeholder="e.g. Psalm 119:117"></label><label>Lyrics<textarea id="lyrics" placeholder="Paste the complete song lyrics"></textarea></label><label>Audio file (MP3, WAV, M4A)<input id="audioFile" type="file" accept="audio/*"></label><button class="btn primary" type="submit">ADD SONG TO THIS DEVICE</button></form><p class="notice">This starter uses browser storage, not secure administrator accounts. Do not upload private or copyrighted material unless you have the rights to use it. A backend is required for secure multi-device administration and shared public uploads.</p></div></div></section>
+
+<section id="community"><div class="wrap"><div class="head"><div class="eyebrow">You are welcome here</div><h2>Join the Shavis Community</h2><p>Share how a song encouraged you or send an enquiry about collaboration and ministry.</p></div>
+<div class="two"><div class="box"><h3>Send a message</h3><form id="contactForm"><label>Your name<input id="contactName" required placeholder="Your name"></label><label>Your email<input id="contactEmail" type="email" required placeholder="you@example.com"></label><label>Your message<textarea id="contactMessage" required placeholder="Write your message..."></textarea></label><button class="btn primary" type="submit">OPEN EMAIL MESSAGE</button></form><p class="notice">This opens your email app. Add your official email address in the script before publishing.</p></div>
+<div class="box"><h3>Stay encouraged</h3><p class="muted">“Let everything that hath breath praise the LORD. Praise ye the LORD.” — Psalm 150:6 (KJV)</p><p class="muted">May every song remind you that God sees you, hears you and calls you closer.</p></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><b class="gold">SHAVIS AI GOSPEL MUSIC</b><br>Songs That Touch Hearts, Music That Draws Souls to God.</div><div>© <span id="year"></span> Shavis AI Gospel Music. All rights reserved.</div></div></footer>
+<div class="modal" id="lyricsModal"><div class="modalbox"><button class="small" id="closeModal">CLOSE ✕</button><h2 id="modalTitle"></h2><p class="muted" id="modalBible"></p><pre id="modalLyrics" style="white-space:pre-wrap;font-family:inherit;color:#e8edf5"></pre></div></div>
+<script>
+const STORE='shavis_gospel_songs_v1';
+const starter=[
+{id:'starter1',title:'Hold Us by Your Hand',description:"A heartfelt prayer for God's guidance and strength in a challenging world.",bible:'Psalm 119:117',lyrics:'Add the final lyrics for this song in Manage Songs.',audio:null},
+{id:'starter2',title:'Hear Our Silent Cry, Lord',description:'A cry for mercy, healing and hope for a generation facing silent battles.',bible:'Psalm 34:17',lyrics:'Add the final lyrics for this song in Manage Songs.',audio:null},
+{id:'starter3',title:'Teach Me That I Will Follow',description:'A young believer’s prayer for courage to follow God and stand firm in faith.',bible:'Proverbs 3:5–6',lyrics:'Add the final lyrics for this song in Manage Songs.',audio:null}
+];
+let songs=JSON.parse(localStorage.getItem(STORE)||'null')||starter;
+const list=document.getElementById('songList'), player=document.getElementById('audioPlayer');
+function save(){localStorage.setItem(STORE,JSON.stringify(songs))}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(filter=''){let filtered=songs.filter(s=>(s.title+' '+s.description).toLowerCase().includes(filter.toLowerCase()));document.getElementById('songCount').textContent=filtered.length+' song(s)';
+list.innerHTML=filtered.map(s=>`<article class="card"><div class="cover">♫</div><div class="cardbody"><h3>${esc(s.title)}</h3><p>${esc(s.description||'Gospel music from Shavis AI Gospel Music.')}</p><div class="row">${s.audio?`<button class="small" onclick="playSong('${s.id}')">▶ PLAY</button>`:'<span class="small" style="opacity:.65">AUDIO NOT ADDED</span>'}<button class="small" onclick="showLyrics('${s.id}')">READ LYRICS</button>${s.audio?`<button class="small" onclick="downloadSong('${s.id}')">DOWNLOAD</button>`:''}</div></div></article>`).join('')||'<p class="muted">No songs found. Try another search.</p>'}
+function playSong(id){let s=songs.find(x=>x.id===id);if(!s||!s.audio)return alert('No audio file has been added to this song yet.');player.src=s.audio;document.getElementById('nowTitle').textContent=s.title;player.play().catch(()=>{});}
+function downloadSong(id){let s=songs.find(x=>x.id===id);if(!s||!s.audio)return;let a=document.createElement('a');a.href=s.audio;a.download=(s.title||'shavis-song').replace(/[^a-z0-9]+/gi,'-')+'.audio';a.click()}
+function showLyrics(id){let s=songs.find(x=>x.id===id);if(!s)return;document.getElementById('modalTitle').textContent=s.title;document.getElementById('modalBible').textContent=s.bible?'Biblical inspiration: '+s.bible:'';document.getElementById('modalLyrics').textContent=s.lyrics||'Lyrics coming soon.';document.getElementById('lyricsModal').classList.add('show')}
+document.getElementById('closeModal').onclick=()=>document.getElementById('lyricsModal').classList.remove('show');
+document.getElementById('lyricsModal').addEventListener('click',e=>{if(e.target.id==='lyricsModal')e.currentTarget.classList.remove('show')});
+document.getElementById('searchSongs').addEventListener('input',e=>render(e.target.value));
+document.getElementById('songForm').addEventListener('submit',e=>{e.preventDefault();let file=document.getElementById('audioFile').files[0];const add=data=>{songs.unshift({id:'s'+Date.now(),title:document.getElementById('title').value.trim(),description:document.getElementById('description').value.trim(),bible:document.getElementById('bible').value.trim(),lyrics:document.getElementById('lyrics').value.trim(),audio:data});try{save();render();e.target.reset();alert('Song added to this device.')}catch(err){alert('Browser storage is full. Try a smaller audio file.');}};if(file){if(file.size>8*1024*1024){alert('For this browser-only version, please use an audio file under 8 MB. A cloud-storage upgrade will remove this small-file limitation.');return}let r=new FileReader();r.onload=()=>add(r.result);r.readAsDataURL(file)}else add(null)});
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const to='YOUR-EMAIL@example.com';if(to.startsWith('YOUR-')){alert('The site owner must add an official contact email before this form can send.');return}let subject=encodeURIComponent('Message for Shavis AI Gospel Music');let body=encodeURIComponent('From: '+contactName.value+' ('+contactEmail.value+')\n\n'+contactMessage.value);location.href=`mailto:${to}?subject=${subject}&body=${body}`});
+document.getElementById('menuBtn').onclick=()=>document.getElementById('nav').classList.toggle('open');
+document.querySelectorAll('#nav a').forEach(a=>a.onclick=()=>document.getElementById('nav').classList.remove('open'));
+
+document.getElementById('composerForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const theme=document.getElementById('songTheme').value.trim();
+ const language=document.getElementById('songLanguage').value;
+ const style=document.getElementById('songStyle').value;
+ const voice=document.getElementById('songVoice').value;
+ const mood=document.getElementById('songMood').value;
+ const tempo=document.getElementById('songTempo').value;
+ const verse=document.getElementById('songVerse').value.trim();
+ const description=`${style}, ${voice.toLowerCase()}, gentle piano introduction, soft acoustic guitar, atmospheric pads, expressive and heartfelt vocal delivery, prayerful storytelling verses, a memorable and powerful chorus, rich gospel choir harmonies, gradual instrumental build-up, emotional bridge, and peaceful piano outro.\\n\\nTempo: ${tempo}.\\nMood: ${mood}.\\nLanguage: ${language}.\\n\\nThe song should communicate this message: ${theme}${verse?'\\nBiblical inspiration: '+verse+'.':''} Make the lyrics sincere, memorable, biblically respectful and spiritually moving. Structure the song with an intro, two or three verses, pre-chorus, repeated chorus, bridge and outro.`;
+ document.getElementById('composerOutput').textContent=description;
+});
+function copyText(text){if(!text.trim())return; navigator.clipboard?.writeText(text).then(()=>alert('Copied to clipboard.')).catch(()=>alert('Copy is unavailable in this browser. You can select and copy the text manually.'))}
+
+function composerPayload(){
+ return {
+  theme:document.getElementById('songTheme').value.trim(),
+  language:document.getElementById('songLanguage').value,
+  style:document.getElementById('songStyle').value,
+  voice:document.getElementById('songVoice').value,
+  mood:document.getElementById('songMood').value,
+  tempo:document.getElementById('songTempo').value,
+  scripture:document.getElementById('songVerse').value.trim()
+ };
+}
+function studioHeaders(){return {'Content-Type':'application/json','x-studio-code':document.getElementById('studioCode').value.trim()};}
+function studioStatus(message,isError=false){const el=document.getElementById('aiStatus');el.textContent=message;el.style.color=isError?'#ff9b9b':'#e6bd68';}
+document.getElementById('generateLyrics').addEventListener('click',async()=>{
+ const data=composerPayload(); if(data.theme.length<8){studioStatus('Please enter a song idea first.',true);return}
+ if(!document.getElementById('studioCode').value.trim()){studioStatus('Enter your private studio access code.',true);return}
+ studioStatus('Generating lyrics. Please wait...');
+ try{
+  const r=await fetch('/api/generate-lyrics',{method:'POST',headers:studioHeaders(),body:JSON.stringify(data)});
+  const result=await r.json();if(!r.ok)throw new Error(result.error||'Lyrics generation failed.');
+  document.getElementById('generatedLyrics').value=result.lyrics;studioStatus('Lyrics generated. Review and edit them before publishing.');
+ }catch(e){studioStatus(e.message,true)}
+});
+document.getElementById('generateAudio').addEventListener('click',async()=>{
+ const data=composerPayload();if(data.theme.length<8){studioStatus('Please enter a song idea first.',true);return}
+ if(!document.getElementById('studioCode').value.trim()){studioStatus('Enter your private studio access code.',true);return}
+ const brief=document.getElementById('composerOutput').textContent;
+ const lyrics=document.getElementById('generatedLyrics').value.trim();
+ const prompt=(brief+'\\nSong theme: '+data.theme+'\\nLyrics direction: '+(lyrics||'Create a complete gospel song with meaningful verses, memorable chorus and emotional bridge.')).slice(0,4000);
+ studioStatus('Generating music. This can take a few minutes. Please keep this page open...');
+ try{
+  const r=await fetch('/api/generate-music',{method:'POST',headers:studioHeaders(),body:JSON.stringify({prompt,instrumental:false})});
+  if(!r.ok){let err={};try{err=await r.json()}catch{}throw new Error(err.error||'Music generation failed.')}
+  const blob=await r.blob();const url=URL.createObjectURL(blob);
+  const audio=document.getElementById('generatedAudio');if(audio.dataset.url)URL.revokeObjectURL(audio.dataset.url);
+  audio.src=url;audio.dataset.url=url;const dl=document.getElementById('downloadGeneratedAudio');dl.href=url;dl.hidden=false;
+  studioStatus('Music generated successfully. Listen and download your MP3.');
+ }catch(e){studioStatus(e.message,true)}
+});
+document.getElementById('copyLyrics').addEventListener('click',()=>copyText(document.getElementById('generatedLyrics').value));
+document.getElementById('copyBrief').addEventListener('click',()=>copyText(document.getElementById('composerOutput').textContent));
+document.getElementById('copyFullPrompt').addEventListener('click',()=>{
+ const theme=document.getElementById('songTheme').value.trim();
+ const desc=document.getElementById('composerOutput').textContent;
+ if(!theme){alert('Enter your song idea first.');return}
+ copyText('Write a complete original Christian gospel song based on this theme: '+theme+'\\n\\n'+desc+'\\n\\nGive the song a strong emotional opening, meaningful verses, a memorable chorus, a spiritually powerful bridge and a moving outro. Avoid clichés and make every section serve the message.');
+});
+
+document.getElementById('year').textContent=new Date().getFullYear();render();
+</script>
+</body></html>
